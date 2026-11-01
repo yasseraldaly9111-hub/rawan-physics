@@ -159,9 +159,9 @@ table.cmp td:first-child{font-weight:600;color:var(--c1);white-space:nowrap}
 .mcq>li{counter-increment:qq;margin-bottom:3mm;break-inside:avoid}
 .mcq>li::before{content:counter(qq,arabic-indic);display:inline-grid;place-items:center;width:5.5mm;height:5.5mm;border-radius:6px;background:var(--c3);color:var(--c1);font-size:8.5pt;font-weight:600;margin-inline-end:2mm;line-height:1}
 .opts{display:grid;grid-template-columns:repeat(4,1fr);gap:2mm;margin-top:1.5mm;font-size:9.6pt}
-.opts span{border:1px solid var(--line);border-radius:10px;padding:.6mm 2.5mm;display:flex;align-items:center;gap:2mm;line-height:1.5;background:#fff}
-.opts span::before{flex:none;width:4.6mm;height:4.6mm;border-radius:50%;border:1.2px solid #c8cee0;display:grid;place-items:center;font-size:7.5pt;font-weight:600;color:var(--muted);line-height:1}
-.opts span:nth-child(1)::before{content:"أ"}.opts span:nth-child(2)::before{content:"ب"}.opts span:nth-child(3)::before{content:"ج"}.opts span:nth-child(4)::before{content:"د"}
+.opts>span{border:1px solid var(--line);border-radius:10px;padding:.6mm 2.5mm;display:flex;align-items:center;gap:2mm;line-height:1.5;background:#fff}
+.opts>span::before{flex:none;width:4.6mm;height:4.6mm;border-radius:50%;border:1.2px solid #c8cee0;display:grid;place-items:center;font-size:7.5pt;font-weight:600;color:var(--muted);line-height:1}
+.opts>span:nth-child(1)::before{content:"أ"}.opts>span:nth-child(2)::before{content:"ب"}.opts>span:nth-child(3)::before{content:"ج"}.opts>span:nth-child(4)::before{content:"د"}
 .blank{display:inline-block;min-width:30mm;border-bottom:1.2px dashed #b7bfd6}
 .lines{height:24mm;background:repeating-linear-gradient(to bottom,transparent 0 7.6mm,#e1e5ef 7.6mm 8mm);margin-top:1mm}
 ol.plain{padding-inline-start:6mm;margin:0}
@@ -300,6 +300,10 @@ ol.wzlist>li{break-inside:avoid;margin:3.5mm 0;border:1px solid var(--line);bord
 .wzp .head .yrs{margin:0;justify-content:flex-end}
 .wzp .head .yr{font-size:8pt}
 
+.sq{margin:1.5mm 0 2mm;padding-inline-start:7mm}.sq li{margin-bottom:1.6mm;line-height:1.8}.sq.la{list-style:lower-alpha}
+.figure.qfig{margin:2.5mm 0 3mm;padding:3mm}.mcq .figure.qfig{margin:2mm 0}
+.drill .q p{margin:1mm 0 2mm}
+.drill .q:has(.mcq){break-inside:auto}.drill>.dh{break-after:avoid}
 
 /* Layout: a night-lab shell — sticky glass bar with grade switch; each view is one column of glowing cards on a deep-navy blueprint grid. */
 :root{
