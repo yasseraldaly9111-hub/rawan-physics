@@ -1,0 +1,112 @@
+/* ===== Light theme (loaded after site.css; remove this file's <link> to return to the dark theme) ===== */
+:root{
+  color-scheme:light;
+  --bg:#f4f6fc; --bg2:#eef2fb; --surface:#ffffff; --surface2:#eef2fb; --raise:#e4eaf9;
+  --ink:#14204a; --text:#34406a; --muted:#68739a; --line:rgba(40,60,140,.13);
+  --accent:#3b5bff; --accent2:#7c4dff; --cyan:#0a8fa3; --amber:#b77900; --rose:#d93d68; --mint:#0f9a70;
+  --night:#ffffff;
+}
+html,body{background:var(--bg) !important}
+body::before{background:var(--bg)}
+
+/* header */
+.bar{background:rgba(255,255,255,.86);box-shadow:0 6px 24px -18px rgba(30,50,120,.45)}
+.nav a{color:var(--text)}
+.nav a[aria-current="page"]{color:var(--accent);background:#e8edff}
+.nav a:hover{background:#eef2ff}
+
+/* cards & buttons */
+.card{background:linear-gradient(180deg,#ffffff,#fbfcff);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 14px 34px -22px rgba(30,50,120,.35)}
+.btn{background:#fff;color:var(--ink)}
+.btn:hover{border-color:rgba(59,91,255,.45);background:#f5f7ff}
+.btn.danger{color:#c62f58;border-color:rgba(217,61,104,.35)}
+.kick{color:#08788a;background:rgba(10,143,163,.08);border-color:rgba(10,143,163,.28)}
+.tag{color:color-mix(in srgb,var(--gc,var(--accent)) 75%,#000)}
+
+/* home hero */
+.hero{background:radial-gradient(circle at 82% 25%,rgba(124,77,255,.16),transparent 52%),radial-gradient(circle at 8% 100%,rgba(10,143,163,.14),transparent 46%),linear-gradient(160deg,#ffffff,#eef2ff);
+  box-shadow:0 24px 50px -34px rgba(40,60,160,.55)}
+.hero::before{opacity:.55}
+.t3dw{color:#1d2f8f;text-shadow:1px 1px 0 #c9d4ff,2px 2px 0 #b6c4ff,3px 3px 0 #a3b4ff,4px 4px 0 #8fa3ff,5px 5px 0 #7b92ff,8px 12px 22px rgba(40,60,160,.25)}
+.hero .sub{color:var(--text)}
+.hero svg.art{filter:drop-shadow(0 18px 30px rgba(90,116,255,.25))}
+.formulas span{animation-name:riseL}
+@keyframes riseL{0%{transform:translateY(0) rotate(-4deg);color:rgba(60,80,170,0)}12%{color:rgba(60,80,170,.28)}80%{color:rgba(60,80,170,.18)}100%{transform:translateY(-520px) rotate(4deg);color:rgba(60,80,170,0)}}
+.stat b{color:var(--accent);text-shadow:none}
+.stat span{color:var(--muted)}
+.gcard:hover{box-shadow:0 18px 36px -22px rgba(40,60,160,.5)}
+.gcard::after{background:linear-gradient(100deg,transparent,rgba(59,91,255,.08),transparent)}
+#bgfx{opacity:.55}
+
+/* chapter cards & reader header */
+/* chapter illustrations were drawn for a dark background: keep them on a deep navy panel */
+.chcard .thumb{background:radial-gradient(circle at 80% 10%,color-mix(in srgb,var(--c2) 35%,transparent),transparent 60%),#121b3d}
+.chcard .no,.reader-top .num{color:color-mix(in srgb,var(--c1) 80%,#000)}
+.reader-top{background:radial-gradient(circle at 92% 0%,color-mix(in srgb,var(--c2) 20%,transparent),transparent 55%),radial-gradient(circle at 0% 100%,color-mix(in srgb,var(--c1) 14%,transparent),transparent 55%),#ffffff}
+.reader-top h1{color:var(--ink)}
+.reader-top p{color:var(--text)}
+.reader-top svg{background:radial-gradient(circle at 70% 20%,color-mix(in srgb,var(--c2) 35%,transparent),transparent 60%),#121b3d;border:0}
+.goalsw h2{color:color-mix(in srgb,var(--c1) 80%,#000)}
+.tabs button{background:#fff}
+
+/* booklet content in the reader */
+.reader{background:#ffffff;color:var(--text)}
+.reader b,.reader h3.sec,.reader .qb{color:var(--ink)}
+.reader .box{background:#f7f9ff;color:var(--text)}
+.reader .def{background:color-mix(in srgb,var(--c1) 7%,#fff)}
+.reader .box .lbl{background:color-mix(in srgb,var(--c1) 14%,#fff);color:color-mix(in srgb,var(--c1) 80%,#000)}
+.reader .know{background:linear-gradient(135deg,#fff8e6,#fffdf5);border-color:#f0d58a}
+.reader .know .lbl{background:#ffefc2;color:#8a5a00}
+.reader .warn{background:#fff1f5;border-color:#f6c1d0}
+.reader .warn .lbl{background:#ffdbe5;color:#a8264c}
+.reader .why .lbl{background:#d8f6f2;color:#0b6b62}
+.reader .act{background:linear-gradient(135deg,color-mix(in srgb,var(--c1) 6%,#fff),#fff)}
+.reader .act .lbl{background:#fff;color:color-mix(in srgb,var(--c1) 80%,#000)}
+.reader .act .res{background:#f4f7ff}
+.reader .law{background:linear-gradient(#fbfcff,#fbfcff) padding-box,linear-gradient(135deg,var(--c1),var(--c2)) border-box !important;color:var(--ink)}
+.reader .law::before{opacity:.35}
+.reader .law .f,.reader .law .eq{color:var(--ink)}
+.reader .law p{color:var(--muted)}
+.reader .law .lbl{background:color-mix(in srgb,var(--c1) 12%,#fff);color:color-mix(in srgb,var(--c1) 80%,#000)}
+.reader .ex{background:#f7f9ff}
+.reader .ex .head{background:color-mix(in srgb,var(--c1) 12%,#fff);color:color-mix(in srgb,var(--c1) 80%,#000)}
+.reader .ex .head span:last-child{background:#fff}
+.reader .ex .sol,.reader .ex .sol p::before{background:#eef3ff}
+.reader table.cmp{background:#fff}
+.reader table.cmp th{background:color-mix(in srgb,var(--c1) 80%,#1b2a6b) !important;color:#fff !important}
+.reader table.cmp tr:nth-child(odd) td{background:#f5f7fd}
+.reader table.cmp td:first-child{color:color-mix(in srgb,var(--c1) 80%,#000)}
+.reader .drill{background:#fbfcff}
+.reader .drill>.dh{background:radial-gradient(circle at 10% 0%,color-mix(in srgb,var(--c2) 45%,transparent),transparent 60%),linear-gradient(135deg,var(--c1),color-mix(in srgb,var(--c1) 60%,#0b1a5c)) !important}
+.reader .q h4{color:color-mix(in srgb,var(--c1) 80%,#000)}
+.reader .opts span,.reader .opts>span{background:#fff;color:var(--text)}
+.reader .mcq>li::before{background:color-mix(in srgb,var(--c1) 14%,#fff);color:color-mix(in srgb,var(--c1) 80%,#000)}
+.reader ol.wzlist>li{background:#fff}
+.reader .wzq{background:linear-gradient(180deg,color-mix(in srgb,var(--c1) 8%,#fff),#fff)}
+.reader .wzq p{color:var(--ink)}
+.reader .an,.reader .yr{background:#fff;color:color-mix(in srgb,var(--c1) 80%,#000)}
+details.answers-box{background:#fbfcff}
+details.answers-box summary{color:color-mix(in srgb,var(--c1) 80%,#000)}
+.wzgroup>h2 span{color:color-mix(in srgb,var(--c1) 80%,#000)}
+.reveal{color:color-mix(in srgb,var(--c1) 80%,#000)}
+.filters{background:rgba(255,255,255,.95)}
+
+/* lab */
+.exp.full{background:var(--bg)}
+.ctl output{color:color-mix(in srgb,var(--c1) 80%,#000)}
+.rd b{color:var(--ink)}
+.note{background:#fff8e6;border-color:#f0d58a;color:#6b4a00}
+.note b{color:#9a6400}
+table.bill tfoot td{color:var(--ink)}
+
+/* class features */
+.stars li{background:linear-gradient(145deg,#fff4d6,#fffaf0);border-color:#f0d58a;color:#4a3500}
+.stars .st{text-shadow:none}
+.bub.s small{color:#e5eaff}
+.toast{background:#14204a;color:#fff}
+.coderow .cur{color:#9a6400}.coderow .cur.open{color:var(--mint)}
+.lockform input{background:#fff}
+
+/* loader */
+#boot{background:#f4f6fc;color:var(--text)}
+.bootmsg b{color:var(--ink)}
